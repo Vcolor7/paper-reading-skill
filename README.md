@@ -28,7 +28,8 @@ https://cdn.jsdelivr.net/gh/Vcolor7/paper-reading-skill@main/downloads/dsh-plugi
 使用 paper-reading 精读这篇论文，一次性讲完。
 ```
 
-精读一次性讲完整篇论文，也可指定略读、某张图或某个公式。需要组会讲稿、自测题或复现计划时，在提问中说明即可。
+> [!TIP]
+> **精读一次性讲完整篇论文**，也可指定略读、某张图或某个公式。需要**组会讲稿、自测题或复现计划**时，在提问中说明即可。
 
 ## 核心功能
 
