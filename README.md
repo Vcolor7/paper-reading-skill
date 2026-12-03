@@ -8,6 +8,9 @@
 
 ## 快速安装
 
+**DeepSeek Harness（DSH）插件版 v1.2.0：** 在「插件 → 添加插件」中输入 `https://github.com/Vcolor7/paper-reading-skill`（或 `github:Vcolor7/paper-reading-skill`）。详见 [DSH 安装教程](docs/DSH.md)。此适配已实现，真实客户端安装仍待验证；普通 DeepSeek 网页版请使用下方通用版。
+
+
 **普通 AI 聊天平台（DeepSeek、Kimi、豆包、通义千问等）：** [下载通用单文件版 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)，与论文 PDF 一起上传，或粘贴指令文本。五份参考文档已内置，不必解压 ZIP 或逐个上传。此方式不是原生 Skill 安装；各平台实际导入与 PDF 图表理解能力尚未逐一测试。
 
 
@@ -74,6 +77,11 @@ paper-reading-skill/
 ├── LICENSE
 ├── CHANGELOG.md
 ├── .gitignore
+├── package.json    # DSH 插件入口
+├── cordis.patch.yml
+├── index.js
+├── locale/
+├── icon.svg
 ├── downloads/      # 可直接导入的 ZIP
 ├── docs/           # 安装指南与兼容性检查
 ├── scripts/        # 安装、检查与打包脚本

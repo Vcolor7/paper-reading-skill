@@ -23,6 +23,15 @@ jobs:
         run: python scripts/package.py --check
       - name: Validate standalone Markdown edition
         run: python scripts/universal.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test DSH provider
+        run: node --test scripts/dsh.test.mjs
+      - name: Check DSH npm package contents
+        run: |
+          npm pack --dry-run --json > "$RUNNER_TEMP/dsh-pack.json"
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const [pack] = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/dsh-pack.json", "utf8")); const paths = new Set(pack.files.map(f => f.path)); for (const p of ["package.json","index.js","cordis.patch.yml","locale/en.json","locale/zh.json","icon.svg","docs/DSH.md","downloads/paper-reading-universal.md","LICENSE"]) assert.ok(paths.has(p), "Missing " + p);'
       - name: Smoke-test local installer
         shell: bash
         run: |

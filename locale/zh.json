@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "论文精读",
+    "description": "注册 paper-reading 技能，支持论文精读、略读、图表公式讲解、实验分析和组会汇报。不新增工具，不主动联网。",
+    "detail": "docs/DSH.md"
+  }
+}

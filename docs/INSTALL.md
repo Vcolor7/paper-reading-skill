@@ -2,6 +2,12 @@
 
 [返回首页 / Home](../README.md) · [Download paper-reading.zip](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip)
 
+## 0. DeepSeek Harness (DSH)
+
+在插件安装框输入 `https://github.com/Vcolor7/paper-reading-skill` 或 `github:Vcolor7/paper-reading-skill`。插件版 1.2.0，无额外依赖；真实 DSH 安装尚未验证。详见 [DSH 专用指南](DSH.md)。项目级原生 Skill 也可复制到 `.dsh/skills/paper-reading/`。
+
+Use the DSH plugin installer or copy the native skill into `.dsh/skills/paper-reading/`. See the [DSH guide](DSH.md).
+
 ## 1. Claude 网页端 / Claude web
 
 1. 下载 `paper-reading.zip`，不要解压。

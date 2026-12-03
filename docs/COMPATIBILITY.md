@@ -2,6 +2,7 @@
 
 | 环境 / Client | 安装方式 / Method | 实机验证 / Runtime |
 |---|---|---|
+| DeepSeek Harness | GitHub bundle / .dsh/skills/ | 实机未测试 / Live untested |
 | Claude web | ZIP upload | 未测试 / Not tested |
 | ChatGPT (Skills enabled) | Upload via Skills UI | 未测试 / Not tested |
 | Claude Code | .claude/skills/ | 未测试 / Not tested |
@@ -19,6 +20,8 @@ python scripts/package.py --check
 ```
 
 检查当前仓库约定的 YAML 元数据、目录名、描述长度、参考文件链接、ZIP 安全路径、CRC 与源码一致性。此检查不是通用 Agent Skills 官方验证器，也不代表模型质量或客户端兼容性。重新生成包：`python scripts/package.py`。
+
+DSH bundle mock-provider test: `node --test scripts/dsh.test.mjs`. This checks the registration contract against a test double, not a running DSH client. `npm pack --dry-run --json` checks packaging without installing dependencies.
 
 ## Manual acceptance / 人工验收
 

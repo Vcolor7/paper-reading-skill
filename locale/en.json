@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Paper reading",
+    "description": "Adds the paper-reading skill for deep reading, figure and equation explanations, experiments, and research presentations. No additional tools or network requests are introduced.",
+    "detail": "docs/DSH.md"
+  }
+}

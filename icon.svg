@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Open research paper">
+  <rect width="64" height="64" rx="14" fill="#24465b"/>
+  <path d="M12 17 Q23 13 32 19 Q41 13 52 17 V45 Q41 41 32 47 Q23 41 12 45Z" fill="#fffaf0"/>
+  <path d="M32 19V47 M18 24H26 M18 30H26 M18 36H26 M38 24H46 M38 30H46 M38 36H44" fill="none" stroke="#24465b" stroke-width="2" stroke-linecap="round"/>
+</svg>

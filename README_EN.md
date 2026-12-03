@@ -6,6 +6,9 @@ An Agent Skill for understanding research papers beyond their abstracts. It conn
 
 ## Quick install
 
+**DeepSeek Harness (DSH) bundle v1.2.0:** enter `https://github.com/Vcolor7/paper-reading-skill` (or `github:Vcolor7/paper-reading-skill`) in Plugins → Add plugin. See the [DSH guide](docs/DSH.md). Live client installation is not yet verified; ordinary DeepSeek chat uses the standalone edition below.
+
+
 **Ordinary AI chats (DeepSeek, Kimi, Doubao, Qwen, etc.):** [download the standalone Markdown edition](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md), attach it with the paper or paste its contents. All five reference guides are embedded. This is prompt-based use, not native Skill installation; client behavior has not been individually tested.
 
 

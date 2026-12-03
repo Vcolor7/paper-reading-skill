@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## [1.2.0] - 2026-12-03
+
+- Added DeepSeek Harness GitHub-installable bundle manifest, Host provider, localized metadata and icon.
+- Reused the existing standalone instructions; native Skill and ZIP stay at 1.1.0.
+- Added DSH-specific installation guide and mock-provider/packaging checks. Live DSH installation is unverified.
+
+## Standalone edition
 
 - Added a standalone Markdown edition for ordinary AI chats, embedding the core instructions and all five reference guides.
 - Added download links and usage guidance; native ZIP and Skill version remain 1.1.0.
