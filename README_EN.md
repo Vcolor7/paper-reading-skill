@@ -4,6 +4,21 @@
 
 An Agent Skill for understanding research papers beyond their abstracts. It connects research motivations to model data flow, equations, figures, experimental evidence, presentation scripts, and comprehension checks. Designed especially for computer vision, deep learning, aerial vision, and tiny object detection, with an adaptable workflow for other fields.
 
+## Quick install
+
+[![Download Skill ZIP](https://img.shields.io/badge/download-Skill%20ZIP-blue)](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip) · [Installation guide](docs/INSTALL.md) · [Compatibility checklist](docs/COMPATIBILITY.md)
+
+**Web:** upload the downloaded ZIP directly using the custom Skills interface in a supported Claude or ChatGPT account.
+
+**Local project:** run the following from the project where you want the skill installed:
+
+```bash
+git clone https://github.com/Vcolor7/paper-reading-skill.git
+python paper-reading-skill/scripts/install.py --agent codex
+```
+
+Replace `codex` with `claude` or `cursor` as needed. On Windows, use `py -3` if appropriate. The installer uses Python 3.9+ and only copies local files; existing installations are not overwritten. The skill itself needs no Python runtime.
+
 ## Features
 
 | Mode | Output |

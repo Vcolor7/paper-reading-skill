@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0] - 2026-12-03
+
+- Added a directly downloadable, self-contained Skill ZIP with license and reference files.
+- Added bilingual installation guidance, a non-overwriting project installer, and a reproducible packaging/check script.
+- Added compatibility acceptance tests and a CI workflow for validation and packaging.
+- Preserved the paper-reading workflow; client runtime compatibility still requires manual testing.
+
 ## [1.0.0] - 2026-12-03
 
 - Initial public-release draft of the paper-reading skill.

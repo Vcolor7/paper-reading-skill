@@ -1,0 +1,45 @@
+name: Validate and package skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate distributable against source
+        run: python scripts/package.py --check
+      - name: Smoke-test local installer
+        shell: bash
+        run: |
+          set -euo pipefail
+          temp="$(mktemp -d)"
+          for agent in codex claude cursor; do
+            python scripts/install.py --agent "$agent" --project "$temp"
+            if python scripts/install.py --agent "$agent" --project "$temp"; then
+              echo "Installer incorrectly overwrote an existing skill"
+              exit 1
+            fi
+          done
+          diff -r paper-reading "$temp/.agents/skills/paper-reading"
+          diff -r paper-reading "$temp/.claude/skills/paper-reading"
+          diff -r paper-reading "$temp/.cursor/skills/paper-reading"
+      - name: Rebuild package
+        run: python scripts/package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper-reading-skill
+          path: downloads/paper-reading.zip
+          if-no-files-found: error

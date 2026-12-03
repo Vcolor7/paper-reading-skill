@@ -17,3 +17,6 @@ outputs/
 *.pth
 *.ckpt
 *.zip
+
+# Public distributable Skill archive
+!downloads/paper-reading.zip

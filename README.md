@@ -6,6 +6,23 @@
 
 尤其适合计算机视觉、深度学习、无人机视觉感知、目标检测及小目标检测；也可按论文结构扩展到其他方向。
 
+## 快速安装
+
+[![Download Skill ZIP](https://img.shields.io/badge/下载-Skill%20ZIP-blue)](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip) · [完整安装指南](docs/INSTALL.md) · [兼容性测试](docs/COMPATIBILITY.md)
+
+**网页端：** 下载上方 `paper-reading.zip`，无需解压或重新打包；在支持自定义 Skills 的 Claude 或 ChatGPT 中使用上传入口（账号需具备此功能）。
+
+**本地 IDE / CLI：** 克隆仓库后，在你要安装 Skill 的项目目录运行：
+
+```bash
+git clone https://github.com/Vcolor7/paper-reading-skill.git
+python paper-reading-skill/scripts/install.py --agent codex
+```
+
+将 `codex` 替换为 `claude` 或 `cursor` 可安装到对应项目目录。Windows 可用 `py -3` 代替 `python`。脚本需要 Python 3.9+，只复制本地文件，不需要管理员权限或联网；Skill 本身不依赖 Python。默认不会覆盖已有 Skill。
+
+安装后上传论文，输入：**使用 paper-reading Skill 精读这篇论文，一次性讲完。**
+
 ## 核心流程
 
 ```mermaid
@@ -54,6 +71,9 @@ paper-reading-skill/
 ├── LICENSE
 ├── CHANGELOG.md
 ├── .gitignore
+├── downloads/      # 可直接导入的 ZIP
+├── docs/           # 安装指南与兼容性检查
+├── scripts/        # 安装、检查与打包脚本
 ├── paper-reading/
 │   ├── SKILL.md
 │   └── references/
@@ -71,7 +91,7 @@ paper-reading-skill/
 
 ## 可靠性与边界
 
-以论文原文为依据，保留真实图表编号；将论文事实、推断与建议区分开；不编造实验数据或首创性。能否读取 PDF 页面、检索论文、访问代码与执行实验取决于宿主工具。AI 输出仍需研究者核验，尤其是公式、指标和复现结论。本仓库未包含第三方论文 PDF、图片、模型权重或数据集，也不声称已在所有支持 Skills 的工具中完成实测。
+以论文原文为依据，保留真实图表编号；将论文事实、推断与建议区分开；不编造实验数据或首创性。能否读取 PDF 页面、检索论文、访问代码与执行实验取决于宿主工具。AI 输出仍需研究者核验，尤其是公式、指标和复现结论。本仓库提供格式检查与人工验收清单，但不保证所有客户端均已通过运行验证。本仓库未包含第三方论文 PDF、图片、模型权重或数据集，也不声称已在所有支持 Skills 的工具中完成实测。
 
 ## 贡献与许可
 
