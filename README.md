@@ -11,8 +11,14 @@
 | 你使用的客户端 | 安装或使用方式 |
 |---|---|
 | ChatGPT，有 Skills 上传入口 | [下载 Skill ZIP](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip)，打开「插件 → Skills → Add → Upload from your computer」并上传。[官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
-| DeepSeek Harness 桌面端 | 打开「插件 → 添加插件」，粘贴 `github:Vcolor7/paper-reading-skill`，安装并启用「论文精读」。[本地安装说明](docs/DSH.md) |
+| DeepSeek Harness 桌面端 | 打开「插件 → 添加插件」，粘贴下方安装地址，安装并启用「论文精读」。[备用地址和本地安装](docs/DSH.md) |
 | 普通 DeepSeek 对话，或没有 Skills 上传入口的 ChatGPT | [下载通用 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)，与论文 PDF 一起上传，或将 Markdown 内容粘贴到对话。 |
+
+**DeepSeek Harness 安装地址**
+
+```text
+https://cdn.jsdelivr.net/gh/Vcolor7/paper-reading-skill@main/downloads/dsh-plugin-paper-reading-1.0.0.tgz
+```
 
 ### 开始阅读
 
@@ -44,6 +50,7 @@ paper-reading/
   SKILL.md                  # 核心阅读指令
   references/               # 五份详细指南
 downloads/
+  dsh-plugin-paper-reading-1.0.0.tgz # DeepSeek Harness 安装包
   paper-reading.zip         # ChatGPT Skill 安装包
   paper-reading-universal.md # GPT / DeepSeek 通用版
 docs/DSH.md                 # DeepSeek Harness 安装指南
@@ -60,8 +67,9 @@ index.js                    # DSH 插件入口
 ```bash
 python scripts/package.py
 python scripts/universal.py
+npm pack --pack-destination downloads
 ```
 
-GitHub Actions 检查安装包、通用版与源码的一致性，以及 DSH 插件注册接口和打包文件。
+GitHub Actions 检查两个安装包、通用版与源码的一致性，并测试 DeepSeek 插件注册。
 
 [更新日志](CHANGELOG.md) · [MIT 开源协议](LICENSE) · 作者：Vcolor7

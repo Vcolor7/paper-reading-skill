@@ -28,10 +28,37 @@ jobs:
           node-version: '22'
       - name: Test DSH provider
         run: node --test scripts/dsh.test.mjs
-      - name: Check DSH npm package contents
+      - name: Validate published DSH tarball against source
         run: |
-          npm pack --dry-run --json > "$RUNNER_TEMP/dsh-pack.json"
-          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const [pack] = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/dsh-pack.json", "utf8")); const paths = new Set(pack.files.map(f => f.path)); for (const p of ["package.json","index.js","cordis.patch.yml","locale/en.json","locale/zh.json","icon.svg","docs/DSH.md","downloads/paper-reading-universal.md","LICENSE"]) assert.ok(paths.has(p), "Missing " + p);'
+          npm pack --json --pack-destination "$RUNNER_TEMP" > "$RUNNER_TEMP/dsh-pack.json"
+          python - <<'PY'
+          import json
+          import os
+          import tarfile
+          from pathlib import Path
+
+          def contents(path):
+              with tarfile.open(path, "r:gz") as archive:
+                  return {
+                      entry.name: archive.extractfile(entry).read()
+                      for entry in archive.getmembers() if entry.isfile()
+                  }
+
+          temp = Path(os.environ["RUNNER_TEMP"])
+          pack, = json.loads((temp / "dsh-pack.json").read_text())
+          filename = pack["filename"]
+          expected = contents(temp / filename)
+          required = [
+              "package.json", "index.js", "cordis.patch.yml", "locale/en.json",
+              "locale/zh.json", "icon.svg", "docs/DSH.md",
+              "downloads/paper-reading-universal.md", "LICENSE",
+          ]
+          for path in required:
+              if f"package/{path}" not in expected:
+                  raise SystemExit(f"Missing from DeepSeek package: {path}")
+          if contents(Path("downloads") / filename) != expected:
+              raise SystemExit("Stale DeepSeek package. Run npm pack --pack-destination downloads.")
+          PY
       - name: Rebuild package
         run: python scripts/package.py
       - uses: actions/upload-artifact@v4

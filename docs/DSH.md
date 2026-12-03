@@ -5,10 +5,18 @@
 打开 DeepSeek Harness 客户端的「插件 → 添加插件」，输入：
 
 ```text
-github:Vcolor7/paper-reading-skill
+https://cdn.jsdelivr.net/gh/Vcolor7/paper-reading-skill@main/downloads/dsh-plugin-paper-reading-1.0.0.tgz
 ```
 
-安装并启用「论文精读」。本地安装时，先克隆仓库或下载并解压源码，再在「添加插件」窗口输入含 `package.json` 的仓库根目录的绝对路径。
+安装并启用「论文精读」。这个地址直接下载插件包，跳过 GitHub 仓库连接检查。
+
+如果 CDN 地址下载失败，可以在同一输入框粘贴备用地址：
+
+```text
+https://raw.githubusercontent.com/Vcolor7/paper-reading-skill/main/downloads/dsh-plugin-paper-reading-1.0.0.tgz
+```
+
+本地安装可以[下载安装包](https://raw.githubusercontent.com/Vcolor7/paper-reading-skill/main/downloads/dsh-plugin-paper-reading-1.0.0.tgz)，直接在「添加插件」窗口输入 `.tgz` 文件的绝对路径。
 
 ## 使用
 
