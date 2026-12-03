@@ -32,21 +32,6 @@ jobs:
         run: |
           npm pack --dry-run --json > "$RUNNER_TEMP/dsh-pack.json"
           node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const [pack] = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/dsh-pack.json", "utf8")); const paths = new Set(pack.files.map(f => f.path)); for (const p of ["package.json","index.js","cordis.patch.yml","locale/en.json","locale/zh.json","icon.svg","docs/DSH.md","downloads/paper-reading-universal.md","LICENSE"]) assert.ok(paths.has(p), "Missing " + p);'
-      - name: Smoke-test local installer
-        shell: bash
-        run: |
-          set -euo pipefail
-          temp="$(mktemp -d)"
-          for agent in codex claude cursor; do
-            python scripts/install.py --agent "$agent" --project "$temp"
-            if python scripts/install.py --agent "$agent" --project "$temp"; then
-              echo "Installer incorrectly overwrote an existing skill"
-              exit 1
-            fi
-          done
-          diff -r paper-reading "$temp/.agents/skills/paper-reading"
-          diff -r paper-reading "$temp/.claude/skills/paper-reading"
-          diff -r paper-reading "$temp/.cursor/skills/paper-reading"
       - name: Rebuild package
         run: python scripts/package.py
       - uses: actions/upload-artifact@v4

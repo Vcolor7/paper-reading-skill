@@ -1,29 +1,22 @@
-# Changelog
+# 更新日志
 
-## [1.2.0] - 2026-12-03
+## 文档与项目精简
 
-- Added DeepSeek Harness GitHub-installable bundle manifest, Host provider, localized metadata and icon.
-- Reused the existing standalone instructions; native Skill and ZIP stay at 1.1.0.
-- Added DSH-specific installation guide and mock-provider/packaging checks. Live DSH installation is unverified.
+- 聚焦 ChatGPT 和 DeepSeek 客户端。
+- 保留原生 Skill ZIP、通用 Markdown 和 DSH 插件。
+- 合并安装说明，移除其他平台的安装脚本及重复示例。
+- 保留核心论文阅读指令与自动化检查。
 
-## Standalone edition
+## 1.2.0
 
-- Added a standalone Markdown edition for ordinary AI chats, embedding the core instructions and all five reference guides.
-- Added download links and usage guidance; native ZIP and Skill version remain 1.1.0.
+- 增加 DeepSeek Harness 插件入口、中文和英文插件信息及图标。
+- 增加 DSH 插件注册与打包检查。
 
-## [1.1.0] - 2026-12-03
+## 1.1.0
 
-- Added a directly downloadable, self-contained Skill ZIP with license and reference files.
-- Added bilingual installation guidance, a non-overwriting project installer, and a reproducible packaging/check script.
-- Added compatibility acceptance tests and a CI workflow for validation and packaging.
-- Preserved the paper-reading workflow; client runtime compatibility still requires manual testing.
+- 增加 Skill ZIP 安装包与通用单文件版。
+- 增加自动构建和一致性检查。
 
-## [1.0.0] - 2026-12-03
+## 1.0.0
 
-- Initial public-release draft of the paper-reading skill.
-- Generalized the original personal workflow and removed fixed reading-history assumptions.
-- Added portable skill metadata, mode routing and reference guides.
-- Added Chinese and English READMEs, usage examples, and MIT license draft.
-- Added explicit evidence checks, incomplete-source handling and host capability limitations.
-
-Repository structure has been checked locally; cross-platform runtime behavior has not been tested.
+- 发布论文精读、略读、逐图逐表、组会汇报及复现指南。
