@@ -8,27 +8,11 @@
 
 ## 安装与使用
 
-### ChatGPT
-
-[下载 Skill ZIP](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip)
-
-打开 ChatGPT 的「插件（Plugins）→ Skills → Add → Upload from your computer」，上传 ZIP。此入口需要账号和工作区开通 Skills 功能；如果没有该入口，使用下方的单文件版即可。[官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-
-### DeepSeek Harness
-
-打开客户端的「插件 → 添加插件」，输入：
-
-```text
-https://github.com/Vcolor7/paper-reading-skill
-```
-
-点击安装并启用「论文精读」。如果需要本地安装，将仓库克隆或下载解压后，在添加插件中选择仓库根目录。[详细安装说明](docs/DSH.md)
-
-### ChatGPT / DeepSeek 通用版
-
-[下载通用 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)
-
-将 Markdown 和论文 PDF 一起上传，或复制 Markdown 内容到对话。无需安装插件，五份参考指南均已包含。
+| 你使用的客户端 | 安装或使用方式 |
+|---|---|
+| ChatGPT，有 Skills 上传入口 | [下载 Skill ZIP](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip)，打开「插件 → Skills → Add → Upload from your computer」并上传。[官方说明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
+| DeepSeek Harness 桌面端 | 打开「插件 → 添加插件」，粘贴 `github:Vcolor7/paper-reading-skill`，安装并启用「论文精读」。[本地安装说明](docs/DSH.md) |
+| 普通 DeepSeek 对话，或没有 Skills 上传入口的 ChatGPT | [下载通用 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)，与论文 PDF 一起上传，或将 Markdown 内容粘贴到对话。 |
 
 ### 开始阅读
 
@@ -38,7 +22,7 @@ https://github.com/Vcolor7/paper-reading-skill
 使用 paper-reading 精读这篇论文，一次性讲完。
 ```
 
-也可指定略读、某张图、某个公式、组会讲稿或复现计划。
+精读一次性讲完整篇论文，也可指定略读、某张图或某个公式。需要组会讲稿、自测题或复现计划时，在提问中说明即可。
 
 ## 核心功能
 

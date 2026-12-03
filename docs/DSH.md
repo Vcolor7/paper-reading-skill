@@ -5,10 +5,10 @@
 打开 DeepSeek Harness 客户端的「插件 → 添加插件」，输入：
 
 ```text
-https://github.com/Vcolor7/paper-reading-skill
+github:Vcolor7/paper-reading-skill
 ```
 
-若需要 GitHub 包地址格式，使用 `github:Vcolor7/paper-reading-skill`。确认来源后安装并启用「论文精读」。也可下载或克隆仓库，在添加插件窗口输入解压后仓库根目录的绝对路径。
+安装并启用「论文精读」。本地安装时，先克隆仓库或下载并解压源码，再在「添加插件」窗口输入含 `package.json` 的仓库根目录的绝对路径。
 
 ## 使用
 

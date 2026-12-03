@@ -27,8 +27,7 @@
     "icon.svg",
     "locale/*.json",
     "docs/DSH.md",
-    "downloads/paper-reading-universal.md",
-    "paper-reading"
+    "downloads/paper-reading-universal.md"
   ],
   "dsh": {
     "bundle": {
