@@ -8,6 +8,8 @@
 | Codex | .agents/skills/ | 未测试 / Not tested |
 | Cursor | .cursor/skills/ | 未测试 / Not tested |
 
+普通聊天平台（DeepSeek、Kimi、豆包、通义千问等）另有 [通用单文件版](../downloads/paper-reading-universal.md)，可通过附件或文本提示使用；并非原生 Skills 兼容性声明，尚未实机验证。
+
 以上是基于官方文档的目标安装方式，不是实测结果。
 
 ## Automated checks / 自动检查

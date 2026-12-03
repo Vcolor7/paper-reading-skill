@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added a standalone Markdown edition for ordinary AI chats, embedding the core instructions and all five reference guides.
+- Added download links and usage guidance; native ZIP and Skill version remain 1.1.0.
+
 ## [1.1.0] - 2026-12-03
 
 - Added a directly downloadable, self-contained Skill ZIP with license and reference files.

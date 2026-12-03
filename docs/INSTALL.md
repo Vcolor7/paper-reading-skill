@@ -44,6 +44,11 @@ Manual installation: copy the entire skill folder to the appropriate parent path
 
 ## 4. 普通 AI 聊天 / Ordinary AI chat
 
+**普通 AI 聊天平台（DeepSeek、Kimi、豆包、通义千问等）：** [下载通用单文件版 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)，与论文 PDF 一起上传，或粘贴指令文本。五份参考文档已内置，不必解压 ZIP 或逐个上传。此方式不是原生 Skill 安装；各平台实际导入与 PDF 图表理解能力尚未逐一测试。
+
+**Ordinary AI chats (DeepSeek, Kimi, Doubao, Qwen, etc.):** [download the standalone Markdown edition](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md), attach it with the paper or paste its contents. All five reference guides are embedded. This is prompt-based use, not native Skill installation; client behavior has not been individually tested.
+
+
 没有原生 Skills 功能时，可上传 `SKILL.md`、`references/` 内相关 Markdown 文档以及论文，要求 AI 严格依照指令阅读。不能读取附件的工具可粘贴相关文字。此方式不是原生安装，也不保证自动触发。
 
 Attach or paste the instructions and relevant references with your paper. This is not native skill discovery.

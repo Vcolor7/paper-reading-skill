@@ -21,6 +21,8 @@ jobs:
           python-version: '3.11'
       - name: Validate distributable against source
         run: python scripts/package.py --check
+      - name: Validate standalone Markdown edition
+        run: python scripts/universal.py --check
       - name: Smoke-test local installer
         shell: bash
         run: |

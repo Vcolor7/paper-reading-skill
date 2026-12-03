@@ -6,6 +6,9 @@ An Agent Skill for understanding research papers beyond their abstracts. It conn
 
 ## Quick install
 
+**Ordinary AI chats (DeepSeek, Kimi, Doubao, Qwen, etc.):** [download the standalone Markdown edition](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md), attach it with the paper or paste its contents. All five reference guides are embedded. This is prompt-based use, not native Skill installation; client behavior has not been individually tested.
+
+
 [![Download Skill ZIP](https://img.shields.io/badge/download-Skill%20ZIP-blue)](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip) · [Installation guide](docs/INSTALL.md) · [Compatibility checklist](docs/COMPATIBILITY.md)
 
 **Web:** upload the downloaded ZIP directly using the custom Skills interface in a supported Claude or ChatGPT account.

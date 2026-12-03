@@ -8,6 +8,9 @@
 
 ## 快速安装
 
+**普通 AI 聊天平台（DeepSeek、Kimi、豆包、通义千问等）：** [下载通用单文件版 Markdown](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading-universal.md)，与论文 PDF 一起上传，或粘贴指令文本。五份参考文档已内置，不必解压 ZIP 或逐个上传。此方式不是原生 Skill 安装；各平台实际导入与 PDF 图表理解能力尚未逐一测试。
+
+
 [![Download Skill ZIP](https://img.shields.io/badge/下载-Skill%20ZIP-blue)](https://github.com/Vcolor7/paper-reading-skill/raw/refs/heads/main/downloads/paper-reading.zip) · [完整安装指南](docs/INSTALL.md) · [兼容性测试](docs/COMPATIBILITY.md)
 
 **网页端：** 下载上方 `paper-reading.zip`，无需解压或重新打包；在支持自定义 Skills 的 Claude 或 ChatGPT 中使用上传入口（账号需具备此功能）。
