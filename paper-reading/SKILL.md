@@ -4,7 +4,7 @@ description: >-
   Read and analyze academic papers, especially computer vision, deep learning, aerial vision, and tiny object detection. Use for paper deep reading, quick reading, figure/table/equation explanation, research presentations, novelty analysis, comprehension quizzes, or reproduction planning. 支持论文精读、略读、逐图逐表、公式推导、组会讲稿、论文创新性分析及复现规划。
 license: MIT
 metadata:
-  version: "1.1.0"
+  version: "1.0.0"
 ---
 
 # Paper Reading Skill — 论文精读与组会汇报

@@ -1,6 +1,6 @@
 # Paper Reading — 通用单文件版 / Universal Edition
 
-> 版本 / Version: 1.1.0 · MIT · Vcolor7
+> 版本 / Version: 1.0.0 · MIT · Vcolor7
 > 本文件由仓库 Skill 核心指令和五份参考文档合并生成，适用于不支持原生 Skills 的 AI 对话平台。This standalone instruction file works as a prompt, not as a native skill installation.
 > 来源 / Source: https://github.com/Vcolor7/paper-reading-skill
 

@@ -22,7 +22,7 @@ https://github.com/Vcolor7/paper-reading-skill
 
 ## 插件说明
 
-插件版本 1.2.0，基于 DSH 的 bundle 和 skill provider 接口，读取包内论文阅读指令。无额外依赖，不新增工具，不主动联网或修改用户文件。若已安装同名本地 Skill，宿主可能按优先级选用本地版本。
+插件版本 1.0.0，基于 DSH 的 bundle 和 skill provider 接口，读取包内论文阅读指令。无额外依赖，不新增工具，不主动联网或修改用户文件。若已安装同名本地 Skill，宿主可能按优先级选用本地版本。
 
 安装问题可在 [Issues](https://github.com/Vcolor7/paper-reading-skill/issues) 反馈，并附客户端版本及错误信息。
 

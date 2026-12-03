@@ -1,5 +1,7 @@
 # Paper Reading Skill · 论文精读
 
+**v1.0.0**
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Validate and package skill](https://github.com/Vcolor7/paper-reading-skill/actions/workflows/skill.yml/badge.svg)](https://github.com/Vcolor7/paper-reading-skill/actions/workflows/skill.yml)
 
 面向 ChatGPT 与 DeepSeek 的论文阅读技能，专注于计算机视觉、深度学习、无人机视觉感知和小目标检测，也适用于其他科研方向。帮助读者从研究动机、模型结构和实验证据出发理解论文，并形成组会讲稿与研究启发。
