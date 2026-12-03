@@ -1,0 +1,45 @@
+# Paper Reading Skill
+
+[简体中文](README.md) · [MIT License](LICENSE) · [Changelog](CHANGELOG.md)
+
+An Agent Skill for understanding research papers beyond their abstracts. It connects research motivations to model data flow, equations, figures, experimental evidence, presentation scripts, and comprehension checks. Designed especially for computer vision, deep learning, aerial vision, and tiny object detection, with an adaptable workflow for other fields.
+
+## Features
+
+| Mode | Output |
+|---|---|
+| Deep reading | One-pass explanation of key sections, methods, figures, equations and experiments |
+| Quick reading | Motivation, method, evidence, limitations and whether to read further |
+| Focused explanation | Specific figures, tables, equations or modules |
+| Research presentation | Opening script, slide outline and figure narration |
+| Comprehension check | Progressive questions and on-demand answers |
+| Reproduction planning | Official code mapping, environment, data and evaluation plan |
+
+## Usage
+
+This is a Markdown instruction package following the [Agent Skills specification](https://agentskills.io/specification), not a standalone application. No Python dependencies are required.
+
+For a Skills-enabled agent, copy the entire `paper-reading/` folder, including `references/`, into the location specified by your host, or import it using the host's documented workflow. Activate the skill and provide a paper PDF, text, or accessible link. Installation and automatic activation vary by host.
+
+For ordinary AI chats, attach or paste `SKILL.md` and the relevant reference files along with your paper. Automatic skill discovery and reference-file access are not guaranteed.
+
+```text
+Use the paper-reading skill to explain this paper in English in a single response.
+Start with motivation and architecture, explain each key figure and module,
+then analyze experiments, limitations and novelty. Finish with a lab meeting
+opening script and comprehension questions.
+```
+
+See examples for [deep reading](examples/deep-reading.md), [quick reading](examples/quick-reading.md), [presentations](examples/presentation.md), and [reproduction](examples/reproduction.md). The skill instructions are primarily in Simplified Chinese and explicitly support user-selected output languages.
+
+## Structure
+
+- `paper-reading/SKILL.md`: metadata, routing, core workflow and quality checks.
+- `paper-reading/references/`: detailed reading, figure, experiment, presentation and reproduction guides.
+- `examples/`: illustrative prompts and expected output structure, not measured evaluation results.
+
+## Limitations and contribution
+
+Paper access, PDF rendering, web retrieval and code execution depend on the host. Verify formulas, numerical results, and reproduction claims against the original paper. Cross-platform runtime testing has not been completed. This repository contains no third-party paper PDFs, figures, datasets or weights.
+
+Issues and pull requests are welcome. Do not submit confidential materials or third-party content without permission. Original instructions and examples are distributed under the [MIT License](LICENSE); third-party materials retain their own licenses.
